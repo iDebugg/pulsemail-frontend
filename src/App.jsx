@@ -248,7 +248,7 @@ function SendMailPage({ user }) {
 
   const [form, setForm] = useState({
     senderName: user?.name || "PulseMail Support",
-    fromEmail: "hello@mailingsuppo88rt.online",
+    fromEmail: "hello@mailingsupport.online",
     to: "",
     cc: "",
     bcc: "",
