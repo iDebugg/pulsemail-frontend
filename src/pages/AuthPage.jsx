@@ -6,9 +6,9 @@ import { postmarkDate } from "../format.js";
 import { BrandMark, Field, Postmark, Stamp } from "../components/ui.jsx";
 
 const COPY = {
-  login: { heading: "Welcome back", sub: "Sign in to your PulseMail workspace.", cta: "Sign in", busy: "Signing in…" },
-  signup: { heading: "Create your account", sub: "Set up a workspace and send your first email in minutes.", cta: "Create account", busy: "Creating account…" },
-  forgot: { heading: "Reset your password", sub: "We'll email you a link to choose a new one.", cta: "Send reset link", busy: "Sending link…" },
+  login: { heading: "Welcome back", sub: "Sign in to your PulseMail workspace.", submit: "Sign in", busy: "Signing in…" },
+  signup: { heading: "Create your account", sub: "Set up a workspace and send your first email in minutes.", submit: "Create account", busy: "Creating account…" },
+  forgot: { heading: "Reset your password", sub: "We'll email you a link to choose a new one.", submit: "Send reset link", busy: "Sending link…" },
 };
 
 const GoogleIcon = (
@@ -161,7 +161,7 @@ export default function AuthPage({ onLogin }) {
 
             <button type="submit" className="btn btn-primary btn-lg btn-block" disabled={loading}>
               {loading && <span className="spinner" aria-hidden="true" />}
-              {loading ? copy.busy : copy.cta}
+              {loading ? copy.busy : copy.submit}
             </button>
           </form>
 

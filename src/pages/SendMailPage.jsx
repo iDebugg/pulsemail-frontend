@@ -56,7 +56,6 @@ export default function SendMailPage({ user }) {
       firstName: "Jessica",
       brandColor: "#008CFF",
       body: tpl.body,
-      cta: tpl.cta,
       support: user?.email || "support@pulsemail.io",
     };
   });
@@ -66,7 +65,7 @@ export default function SendMailPage({ user }) {
     setSelected(id);
     setSent(null);
     setErrors({});
-    setForm((prev) => ({ ...prev, subject: t.subject, body: t.body, cta: t.cta, support: t.support }));
+    setForm((prev) => ({ ...prev, subject: t.subject, body: t.body, support: t.support }));
     showToast(`Template loaded: ${t.name}`);
   }, [showToast]);
 
@@ -101,7 +100,6 @@ export default function SendMailPage({ user }) {
           body: form.body,
           senderName: form.senderName,
           fromEmail: form.fromEmail,
-          cta: form.cta,
           brandColor: form.brandColor,
           firstName: form.firstName,
           support: form.support,
@@ -143,7 +141,7 @@ export default function SendMailPage({ user }) {
       <section className="tpl-strip" aria-labelledby="tpl-title">
         <div className="section-head">
           <h2 id="tpl-title" className="section-title">Templates</h2>
-          <p className="section-note">Choosing one replaces the subject, message, button and support contact.</p>
+          <p className="section-note">Choosing one replaces the subject, message and support contact.</p>
         </div>
         <div className="tpl-row">
           {EMAIL_TEMPLATES.map((t) => {
@@ -264,7 +262,6 @@ export default function SendMailPage({ user }) {
                     <input className="input mono" aria-label="Brand colour hex code" value={form.brandColor} onChange={(e) => upd("brandColor", e.target.value)} />
                   </div>
                 </div>
-                <Field label="Button label" value={form.cta} onChange={(v) => upd("cta", v)} />
                 <Field label="Support contact" value={form.support} onChange={(v) => upd("support", v)} />
               </div>
             </div>
