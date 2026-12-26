@@ -10,7 +10,6 @@ export default function LivePreview({ form, previewMode }) {
   const fill = (text) => text.replace(/\{\{brand\}\}/g, brand).replace(/\{\{month\}\}/g, "May");
   const subject = fill(form.subject || "Your subject line here");
   const bodyText = fill(form.body || "Start writing your email content...");
-  const cta = form.cta || "Click Here →";
   const lines = bodyText.split("\n").filter(Boolean);
   const isPhone = previewMode === "phone";
   const pad = isPhone ? "18px 16px" : "28px 32px";
@@ -61,11 +60,7 @@ export default function LivePreview({ form, previewMode }) {
           return <p key={i} style={{ fontSize: 14, color: "#374151", lineHeight: 1.7, margin: "10px 0" }}>{trimmed}</p>;
         })}
 
-        <div style={{ margin: "24px 0" }}>
-          <div style={{ display: "inline-block", padding: "14px 32px", borderRadius: 8, background: brandColor, color: "#fff", fontSize: 14, fontWeight: 700, letterSpacing: "0.02em" }}>{cta}</div>
-        </div>
-
-        <div style={{ borderTop: "1px solid #E5E7EB", paddingTop: 16, fontSize: 12, color: "#9CA3AF", lineHeight: 1.6 }}>
+        <div style={{ borderTop: "1px solid #E5E7EB", marginTop: 24, paddingTop: 16, fontSize: 12, color: "#9CA3AF", lineHeight: 1.6 }}>
           This email was sent by <strong style={{ color: "#6B7280" }}>{brand}</strong>.
         </div>
 

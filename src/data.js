@@ -9,7 +9,6 @@ export const EMAIL_TEMPLATES = [
     catColor: "#1E7F55",
     subject: "Welcome to PulseMail! 👋",
     body: "We're thrilled to have you on board!\n\nHere's how to get the most out of your first week:\n\n1. Set up your profile and preferences\n2. Explore your dashboard and key features\n3. Reach out anytime — our support team is here for you\n\nWe're glad you're here, and we can't wait to help you succeed. Just reply to this email if you ever have a question.",
-    cta: "Get Started →",
     support: "+1 (800) 123-4567",
   },
   {
@@ -20,7 +19,6 @@ export const EMAIL_TEMPLATES = [
     catColor: "#C99214",
     subject: "🎁 Exclusive 30% OFF — Limited Time!",
     body: "Good news — we've got something special for you.\n\nFor a limited time, take an exclusive discount on any of our premium plans:\n\n1. Click the button below to visit our store\n2. Add your favorite items to your cart\n3. Enter code SAVE30 at checkout\n\nThis offer runs through December 31, 2024, so don't wait too long!",
-    cta: "Claim Your Discount →",
     support: "+1 (800) 000-1234",
   },
   {
@@ -31,7 +29,6 @@ export const EMAIL_TEMPLATES = [
     catColor: "#2343D1",
     subject: "📰 Your May Update from PulseMail",
     body: "Here's what's new this month.\n\nWe've been hard at work — new features, growing momentum, and a few things we think you'll love:\n\n• New template builder is live\n• Open rates are up across the board\n• Fresh tips on writing subject lines that get opened\n\nThanks for being part of the journey. Hit reply anytime — we'd love to hear from you.",
-    cta: "Read Full Update →",
     support: "+1 (800) 123-4567",
   },
   {
@@ -42,7 +39,6 @@ export const EMAIL_TEMPLATES = [
     catColor: "#6B4FB8",
     subject: "Quick follow-up from PulseMail",
     body: "Just circling back on my last message — I know inboxes get busy, so wanted to make sure this didn't get buried.\n\nI'd love to show you how {{brand}} can streamline your workflow and save your team real time each week.\n\nGot 15 minutes this week for a quick call?",
-    cta: "Book a Quick Call →",
     support: "+1 (800) 000-5678",
   },
   {
@@ -53,7 +49,6 @@ export const EMAIL_TEMPLATES = [
     catColor: "#BE3A2C",
     subject: "Your {{brand}} Invoice #MF-2024-0042",
     body: "Thanks for your payment — here are your invoice details:\n\nInvoice #MF-2024-0042\nDate: November 22, 2024\nPlan: Pro Monthly — $49.00\nStatus: Paid\n\nYour next billing date is December 22, 2024. You can update your billing details anytime in your account settings.",
-    cta: "Download Invoice →",
     support: "billing@mailflow.io",
   },
 ];
