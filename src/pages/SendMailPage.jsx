@@ -7,7 +7,7 @@ import { postmarkDate } from "../format.js";
 import { Field, Postmark, Stamp, Toast } from "../components/ui.jsx";
 import LivePreview from "../components/LivePreview.jsx";
 
-const DEFAULT_FROM = "hello@supportpulsemail.online";
+const DEFAULT_FROM = "hello@assistdsk.com";
 
 function LineInput({ id, label, value, onChange, error, placeholder, className = "", ...rest }) {
   const autoId = useId();
